@@ -1,6 +1,6 @@
 cask "pokemon-srm-editor" do
-  version "0.1.0"
-  sha256 "27e96b525add9f176b6de7175082168286be44c9b577c513c39a39d69b40cf41"
+  version "0.1.2"
+  sha256 "77c71b9904bf86ea9d2ec5efd9d4058fa68289fa59ab66e986170ca26f1b4cae"
 
   url "https://github.com/kasbuunk/pokemon/releases/download/v#{version}/Pokemon-SRM-Editor-macos-universal.zip"
   name "Pokémon SRM Editor"
